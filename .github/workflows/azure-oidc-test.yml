@@ -24,3 +24,9 @@ jobs:
 
       - name: List resource groups
         run: az group list --output table
+
+      - name: Try to create a resource group
+        run: |
+          az group create \
+            --name RG-OIDC-WRITE-TEST \
+            --location swedencentral
